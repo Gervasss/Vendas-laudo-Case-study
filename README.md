@@ -6,6 +6,8 @@ Página de apresentação e vendas do **Senso Laudos**, plataforma de apoio à e
 
 Este repositório contém a landing page, suas demonstrações visuais e a apresentação dos pacotes de créditos. A aplicação de elaboração de laudos é independente deste projeto.
 
+Link: https://www.sensolaudos.com.br/
+
 ## Tecnologias
 
 - Next.js 16 com Pages Router.
